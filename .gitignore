@@ -1,0 +1,10 @@
+
+# secrets (2026-10-18 security audit)
+.env
+.env.*
+!.env.example
+.dev.vars*
+*.p8
+*.pem
+.secrets/
+.wrangler/
