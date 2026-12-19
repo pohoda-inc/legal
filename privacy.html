@@ -32,13 +32,13 @@
     <div class="wrap">
       <a class="back" href="/legal/">← 法的情報トップ</a>
       <h1>プライバシーポリシー</h1>
-      <p class="updated">制定日：2026年6月9日 ／ 最終改定：2026年12月18日</p>
+      <p class="updated">制定日：2026年6月9日 ／ 最終改定：2026年12月19日</p>
     </div>
   </section>
 
   <div class="legal-body prose">
 
-  <p class="lede">杉本 啓輔（屋号：Pohoda。以下「当方」）は、当方が提供する iOS/macOS アプリケーション「KATACHI」「Keep In Touch」「Glidwell」「Graph」「One CRM」「One Inventory」「Utility」「Costs」「Limitos」および「YANE」（iOS アプリと Web サービス yane.pohoda.jp を含みます）、ならびに Thunderbird のアドオン「AI Mail Auto for Thunderbird」と Web サービス「ネアゲル｜値上げ交渉資料 自動作成サービス」（pohoda.jp/neage/。以下「ネアゲル」）、iPhone アプリ「ヨリチカ」とその先行登録のページ（pohoda.jp/yorichika/）（以下あわせて「本アプリ」）における個人情報の取扱いについて、以下のとおり定めます。</p>
+  <p class="lede">杉本 啓輔（屋号：Pohoda。以下「当方」）は、当方が提供する iOS/macOS アプリケーション「KATACHI」「Keep In Touch」「Glidwell」「Graph」「One CRM」「One Inventory」「Utility」「Costs」「Limitos」「Bakesum」および「YANE」（iOS アプリと Web サービス yane.pohoda.jp を含みます）、ならびに Thunderbird のアドオン「AI Mail Auto for Thunderbird」と Web サービス「ネアゲル｜値上げ交渉資料 自動作成サービス」（pohoda.jp/neage/。以下「ネアゲル」）、iPhone アプリ「ヨリチカ」とその先行登録のページ（pohoda.jp/yorichika/）（以下あわせて「本アプリ」）における個人情報の取扱いについて、以下のとおり定めます。</p>
 
   <h2>1. 基本方針</h2>
   <p>本アプリは「ローカルファースト」を原則とします。ユーザーがアプリ内で記録する情報は、原則としてユーザーのデバイス内にのみ保存され、当方のサーバーには送信されません。<strong>当方がこれらの記録内容を閲覧・取得することはできません。</strong>本アプリは広告を表示せず、ユーザーの行動を他社サービスをまたいで追跡（トラッキング）しません（YANE の法人ページで、Meta の広告から来た方の申し込みの数を測ることだけは例外で、2-26-2 のとおりです）。分析 SDK・トラッキング SDK は使用していません。</p>
@@ -415,6 +415,17 @@
     </ul>
     <p>お名前・連絡先・相手の個人的なことは、書かないでください。返事が必要なときは、info@pohoda.jp までメールでご連絡ください。</p>
   </div>
+  <div class="app-block" id="bakesum">
+    <div class="app-head">Bakesum</div>
+    <h3>2-77. アプリ内で記録される情報</h3>
+    <p>ユーザーが入力する材料の名前・買った量と値段、レシピ（使う量・できる数・作業時間・時給・光熱費などの費用）、売値、店の名前、メニューに載せる品名等は、<strong>ユーザーのデバイス内（SwiftData）に保存</strong>されます。アカウントの登録は不要です。分析 SDK・広告 SDK は使用していません。購入の処理（Apple の StoreKit）と iCloud の同期（2-78）を除き、ネットワーク通信を行いません。</p>
+    <h3>2-78. iCloud での同期</h3>
+    <p>材料とレシピは、<strong>ユーザー自身の iCloud（Apple のプライベートデータベース。CloudKit）</strong>を通じて、同じ Apple アカウントでサインインしているユーザーの iPhone・iPad の間で同期されます。店の名前や単位・初期値などの設定は、Apple の iCloud のキーバリュー保存（NSUbiquitousKeyValueStore）で同期されます。これらのデータはユーザーの iCloud アカウントに保存され、<strong>当方のサーバーには送信されず、当方が閲覧・取得することはできません</strong>。iCloud にサインインしていない場合は、端末の中だけに保存されます。iCloud のデータの取扱いは Apple の定めによります。</p>
+    <h3>2-79. メニューと原価表の画像</h3>
+    <p>メニューと原価表の画像（有料）は、ユーザーの端末の中で作られます。画像は、ユーザーが共有シートで選んだ送り先（Instagram・LINE・写真など）にだけ渡り、当方には送信されません。お客さん向けのメニューには、原価は載りません。</p>
+    <h3>2-80. 課金情報</h3>
+    <p>買い切りの購入・復元は<strong>Apple の StoreKit を通じてのみ</strong>行われます。当方はクレジットカード番号その他の決済情報を取得しません（Apple が処理します）。購入管理のための第三者サービスは利用していません。</p>
+  </div>
   <h2>3. 利用目的</h2>
   <ul>
     <li>本アプリの機能提供</li>
@@ -510,6 +521,7 @@
         <a href="/utility.html">Utility</a>
         <a href="/costs.html">Costs</a>
         <a href="/limitos.html">Limitos</a>
+        <a href="/bakesum.html">Bakesum</a>
         <a href="/dayglyph.html">Dayglyph</a>
         <a href="/dayday.html">DayDay</a>
         <a href="/pre-interview.html">Pre Interview</a>
